@@ -1,0 +1,20 @@
+body {
+	font-family: system-ui, comic-sans;
+	display: grid;
+	place-content: center;
+	min-height: 100vh;
+	margin: 0;
+	background: #03f103;
+	font-size: 12px;
+	text-align: center;
+}
+button {
+	padding: 0.4rem 0.2rem;
+	border-radius: 8px;
+	border: 0;
+	background: #5e04c4d3;
+	color: rgb(10, 231, 10);
+	cursor: pointer;
+	
+	
+}
